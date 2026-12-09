@@ -1,5 +1,6 @@
 # Entrega · Evaluación 1 · Git y GitHub
 
+- Nombre completo: Mariana Serna Ocampo
 - Ficha: 3349882
 - Usuario de GitHub: mariana874
 - URL del repositorio: https://github.com/mariana874/evaluacion1-git-github
