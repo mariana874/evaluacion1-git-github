@@ -1,13 +1,14 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hackatón ADSO 2026</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hackatón ADSO 2026 · CDITI</title>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header>
-    <h1>Hackatón ADSO 2026</h1>
+  <header class="encabezado">
+    <p class="logo">Hackatón ADSO 2026</p>
     <nav aria-label="Navegación principal">
       <a href="#inicio">Inicio</a>
       <a href="#agenda">Agenda</a>
@@ -15,12 +16,15 @@
       <a href="#ubicacion">Ubicación</a>
     </nav>
   </header>
+
   <main>
-    <section id="inicio">
-      <h2>Construye una solución en equipo</h2>
-      <p>Ejercicio de la ficha 3349882 del SENA CDITI, Dosquebradas.</p>
+    <section id="inicio" class="portada">
+      <h1>Hackatón ADSO 2026</h1>
+      <p>24 horas para construir una solución web que ayude a un negocio de la región.</p>
+      <p class="fecha">Sábado 5 de diciembre · CDITI Dosquebradas</p>
     </section>
-    <section id="agenda">
+
+    <section id="agenda" class="seccion">
       <h2>Agenda del evento</h2>
       <ul>
         <li><time datetime="08:30">8:30 a. m.</time> · Registro y bienvenida</li>
@@ -28,18 +32,23 @@
         <li><time datetime="10:00">10:00 a. m.</time> · Inicio del trabajo en equipos</li>
       </ul>
     </section>
-    <section id="inscripcion">
+
+    <section id="inscripcion" class="seccion">
       <h2>Inscripción</h2>
       <p>Cupo propuesto para el ejercicio: 30 personas.</p>
       <p>Requisitos propuestos: ser aprendiz de ADSO y contar con un equipo portátil.</p>
       <p><a href="mailto:servicioalciudadano@sena.edu.co?subject=Consulta%20Hackaton%20ADSO">Consultar al SENA por correo</a></p>
     </section>
-    <section id="ubicacion">
+
+    <section id="ubicacion" class="seccion">
       <h2>Ubicación</h2>
       <p>SENA CDITI, transversal 7 con calle 26, barrio Santa Isabel, Dosquebradas, Risaralda.</p>
       <p><a href="https://www.google.com/maps/search/?api=1&amp;query=CDITI+SENA+Dosquebradas">Ver la sede en Google Maps</a></p>
     </section>
   </main>
-  <footer><p>SENA CDITI · Programa ADSO</p></footer>
+
+  <footer class="pie">
+    <p>SENA · CDITI Dosquebradas · Programa ADSO</p>
+  </footer>
 </body>
 </html>
